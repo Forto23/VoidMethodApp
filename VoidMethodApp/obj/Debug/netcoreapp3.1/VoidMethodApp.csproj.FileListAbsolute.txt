@@ -1,0 +1,13 @@
+C:\Users\gabf1\source\repos\VoidMethodApp\VoidMethodApp\bin\Debug\netcoreapp3.1\VoidMethodApp.exe
+C:\Users\gabf1\source\repos\VoidMethodApp\VoidMethodApp\bin\Debug\netcoreapp3.1\VoidMethodApp.deps.json
+C:\Users\gabf1\source\repos\VoidMethodApp\VoidMethodApp\bin\Debug\netcoreapp3.1\VoidMethodApp.runtimeconfig.json
+C:\Users\gabf1\source\repos\VoidMethodApp\VoidMethodApp\bin\Debug\netcoreapp3.1\VoidMethodApp.runtimeconfig.dev.json
+C:\Users\gabf1\source\repos\VoidMethodApp\VoidMethodApp\bin\Debug\netcoreapp3.1\VoidMethodApp.dll
+C:\Users\gabf1\source\repos\VoidMethodApp\VoidMethodApp\bin\Debug\netcoreapp3.1\VoidMethodApp.pdb
+C:\Users\gabf1\source\repos\VoidMethodApp\VoidMethodApp\obj\Debug\netcoreapp3.1\VoidMethodApp.csproj.AssemblyReference.cache
+C:\Users\gabf1\source\repos\VoidMethodApp\VoidMethodApp\obj\Debug\netcoreapp3.1\VoidMethodApp.AssemblyInfoInputs.cache
+C:\Users\gabf1\source\repos\VoidMethodApp\VoidMethodApp\obj\Debug\netcoreapp3.1\VoidMethodApp.AssemblyInfo.cs
+C:\Users\gabf1\source\repos\VoidMethodApp\VoidMethodApp\obj\Debug\netcoreapp3.1\VoidMethodApp.csproj.CoreCompileInputs.cache
+C:\Users\gabf1\source\repos\VoidMethodApp\VoidMethodApp\obj\Debug\netcoreapp3.1\VoidMethodApp.dll
+C:\Users\gabf1\source\repos\VoidMethodApp\VoidMethodApp\obj\Debug\netcoreapp3.1\VoidMethodApp.pdb
+C:\Users\gabf1\source\repos\VoidMethodApp\VoidMethodApp\obj\Debug\netcoreapp3.1\VoidMethodApp.genruntimeconfig.cache

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36422.26
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VoidMethodApp", "VoidMethodApp\VoidMethodApp.csproj", "{BF066341-9757-4D59-BADB-F502566697B4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF066341-9757-4D59-BADB-F502566697B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF066341-9757-4D59-BADB-F502566697B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF066341-9757-4D59-BADB-F502566697B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF066341-9757-4D59-BADB-F502566697B4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B3AD1494-82B1-4D28-9D6F-127C1AADE2E0}
+	EndGlobalSection
+EndGlobal
